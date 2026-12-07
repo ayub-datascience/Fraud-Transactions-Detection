@@ -229,5 +229,5 @@ This project is developed for educational and experimental purposes. The models 
 **Primary Evaluation Metrics:** Precision, Recall, PR-AUC
 
 ## Author
-Ayub
+**Ayub**
 Engineering Student | Aspiring Data Scientist / Machine Learning Intern
